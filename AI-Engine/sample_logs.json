@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "logs": [
+      "ERROR payment-service Redis timeout after 3000ms",
+      "WARN gateway-service latency increased",
+      "ERROR auth-service unable to fetch session"
+    ]
+  },
+  {
+    "id": 2,
+    "logs": [
+      "ERROR DB connection timeout",
+      "ERROR inventory-service query failed",
+      "WARN CPU usage above 90%"
+    ]
+  },
+  {
+    "id": 3,
+    "logs": [
+      "ERROR Kafka broker unavailable",
+      "WARN message queue lag increasing",
+      "ERROR notification-service publish failed"
+    ]
+  }
+]
